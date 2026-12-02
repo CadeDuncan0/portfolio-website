@@ -2,7 +2,7 @@ import { Download } from '@/components/icons'
 import { profile } from '@/lib/data'
 
 /**
- * Primary call-to-action: downloads the resume PDF straight from public/docs.
+ * Primary call-to-action: downloads the resume PDF straight from public/resume.
  * The magenta accent plus the .cta-pulse glow keep it the loudest interactive
  * element on an otherwise cyan page, so it reads as the thing to click.
  */
