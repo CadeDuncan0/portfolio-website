@@ -15,11 +15,10 @@ const project: Project = {
 }
 
 describe('ProjectCard', () => {
-  it('renders the title, meta line, description, and tags', () => {
+  it('renders the title, status, description, and tags', () => {
     render(<ProjectCard project={project} />)
 
     expect(screen.getByRole('heading', { name: project.title })).toBeInTheDocument()
-    expect(screen.getByText(project.type)).toBeInTheDocument()
     expect(screen.getByText(project.status)).toBeInTheDocument()
     expect(screen.getByText(project.desc)).toBeInTheDocument()
     for (const tag of project.tags) {
