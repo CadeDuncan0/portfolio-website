@@ -10,11 +10,11 @@
     },
     {
       "source": "/docs",
-      "destination": "https://documentation-peach-nu.vercel.app//docs"
+      "destination": "https://documentation-peach-nu.vercel.app/docs"
     },
     {
       "source": "/docs/:path*",
-      "destination": "https://documentation-peach-nu.vercel.app//docs/:path*"
+      "destination": "https://documentation-peach-nu.vercel.app/docs/:path*"
     }
   ]
 }
