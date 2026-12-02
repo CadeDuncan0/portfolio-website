@@ -40,14 +40,12 @@ jobs:
         uses: actions/checkout@v4
 
       # Step 2 — Install Node.js and enable npm caching.
-      # node-version '20' matches the Dockerfile base image (node:20-alpine).
-      # Keeping CI and container on the same major version prevents
-      # "works in Docker, fails in CI" divergence.
+      # node-version '26' matches package.json engines and Vercel's Node 26 runtime.
 
       - name: Setup Node.js
         uses: actions/setup-node@v4
         with:
-          node-version: '20'
+          node-version: '26'
           cache: 'npm'
 
       # Step 3 — Install dependencies deterministically.
