@@ -127,8 +127,8 @@ export const projects: Project[] = [
     title: 'GameList',
     type: 'Web App',
     status: 'In Development',
-    desc: "A full-stack video game tracking and social platform inspired by AniList, with library tracking, ratings and reviews, activity feeds, and forums.",
+    desc: 'A full-stack video game tracking and social platform inspired by AniList, with library tracking, ratings and reviews, activity feeds, and forums.',
     tags: ['React', 'Next.js', 'TypeScript', 'Supabase'],
     preview: 'url(/imgs/projects/gamelist.svg) center/cover no-repeat, linear-gradient(135deg,#141a4d,#3a1f6b)',
-  }
+  },
 ]
