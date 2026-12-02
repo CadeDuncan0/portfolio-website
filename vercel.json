@@ -7,6 +7,14 @@
     {
       "source": "/desktop/:path*",
       "destination": "https://portfolio-website-desktop.vercel.app/desktop/:path*"
+    },
+    {
+      "source": "/docs",
+      "destination": "https://documentation-peach-nu.vercel.app//docs"
+    },
+    {
+      "source": "/docs/:path*",
+      "destination": "https://documentation-peach-nu.vercel.app//docs/:path*"
     }
   ]
 }
